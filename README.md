@@ -46,3 +46,7 @@ See [docs/deployment-guide.md](docs/deployment-guide.md).
 - `docs/screenshots/02-dealers.png` - dealers listed for the selected product
 - `docs/screenshots/03-dealer-price.png` - price shown for one dealer
 - `docs/screenshots/04-all-dealers.png` - table with every dealer price
+
+## Integration smoke checklist
+
+With all three local services running, verify product loading, dealer selection, one-dealer prices and all-dealer prices; then stop one API and observe the frontend failure behavior. These are manual review steps, not a reported CI pass. This is a coursework demonstration.
